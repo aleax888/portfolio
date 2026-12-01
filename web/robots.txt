@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio.alex-maglio-neyra-herrada.workers.dev/sitemap.xml

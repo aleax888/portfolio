@@ -1,6 +1,14 @@
 {
-  "name": "Flutter App",
-  "short_name": "Flutter",
+  "name": "Alex Maglio Neyra Herrada | Software Engineer",
+  "short_name": "Alex Neyra",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0xFF1E202C",
+  "theme_color": "#0xFF693B93",
+  "description": "Professional portfolio of Alex Maglio Neyra Herrada, Software Engineer specializing in mobile development, backend engineering, and artificial intelligence.",
+  "orientation": "any",
+  "lang": "en",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icons/Icon-192.png",
@@ -24,8 +32,5 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
-  "display": "standalone"
+  ]
 }

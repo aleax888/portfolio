@@ -1,38 +1,106 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
 
-  <!-- iOS meta tags & icons -->
+  <!-- Primary SEO -->
+  <title>Alex Maglio Neyra Herrada | Software Engineer</title>
+
+  <meta name="description"
+    content="Alex Maglio Neyra Herrada is a Software Engineer specializing in Flutter, mobile development, backend engineering, and artificial intelligence. Explore his professional portfolio, projects, and technical expertise.">
+
+  <meta name="author" content="Alex Maglio Neyra Herrada">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://portfolio.alex-maglio-neyra-herrada.workers.dev/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alex Maglio Neyra Herrada">
+  <meta property="og:title" content="Alex Maglio Neyra Herrada | Software Engineer">
+  <meta property="og:description"
+    content="Software Engineer focused on high-performance mobile applications, backend development, and artificial intelligence.">
+  <meta property="og:url" content="https://portfolio.alex-maglio-neyra-herrada.workers.dev/">
+  <meta property="og:image" content="https://portfolio.alex-maglio-neyra-herrada.workers.dev/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alex Maglio Neyra Herrada - Software Engineer Portfolio">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Maglio Neyra Herrada | Software Engineer">
+  <meta name="twitter:description"
+    content="Explore my projects, professional experience, and technical expertise in software engineering.">
+  <meta name="twitter:image" content="https://portfolio.alex-maglio-neyra-herrada.workers.dev/og-image.png">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Alex Maglio Neyra Herrada | Software Engineer",
+    "url": "https://portfolio.alex-maglio-neyra-herrada.workers.dev/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://portfolio.alex-maglio-neyra-herrada.workers.dev/#person",
+      "name": "Alex Maglio Neyra Herrada",
+      "alternateName": "Alex Neyra Herrada",
+      "jobTitle": "Software Engineer",
+      "url": "https://portfolio.alex-maglio-neyra-herrada.workers.dev/",
+      "image": "https://portfolio.alex-maglio-neyra-herrada.workers.dev/assets/assets/images/me/casual.png",
+      "description": "Computer Science professional with a Professional Degree, dedicated to building high-performance mobile solutions and exploring artificial intelligence.",
+      "knowsAbout": [
+        "Software Engineering",
+        "Computer Science",
+        "Mobile Application Development",
+        "Flutter",
+        "Dart",
+        "BLoC",
+        "Dio",
+        "SQLite",
+        "Firebase",
+        "Melos",
+        "Mason",
+        "Backend Development",
+        "Python",
+        "Django",
+        "FastAPI",
+        "Amazon Web Services",
+        "PostgreSQL",
+        "Microsoft SQL Server",
+        "Artificial Intelligence",
+        "Agentic AI",
+        "Bash",
+        "Postman",
+        "Git",
+        "GitHub"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/alex-maglio-neyra-herrada-04271432a/"
+      ]
+    }
+  }
+  </script>
+
+  <!-- Google Search Console verification -->
+  <meta name="google-site-verification" content="_rLarXEUBJOglwZ8V1CaS86Z58oMsLMIy8FbaFF543k" />
+
+  <!-- Mobile and iOS -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="portfolio">
+  <meta name="apple-mobile-web-app-title" content="Alex Neyra">
+
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png" />
-
-  <title>portfolio</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+
+  <!-- Startup Loader -->
   <style>
     #startup-loader {
       position: fixed;
@@ -54,7 +122,8 @@
       object-fit: contain;
     }
 
-    @media (max-width: 600px), (max-height: 600px) and (pointer: coarse) {
+    @media (max-width: 600px),
+    (max-height: 600px) and (pointer: coarse) {
       #startup-loader img {
         width: min(55vmin, 220px);
         max-width: 100%;
@@ -66,14 +135,49 @@
 </head>
 
 <body>
-  <div id="startup-loader" role="status" aria-label="Cargando el portafolio">
+  <div id="startup-loader" role="status" aria-label="Loading portfolio">
     <img src="assets/assets/animations/logo-loading.svg" alt="">
   </div>
+
+  <noscript>
+    <style>
+      #startup-loader {
+        display: none;
+      }
+    </style>
+
+    <main>
+      <h1>Alex Maglio Neyra Herrada</h1>
+      <h2>Software Engineer</h2>
+
+      <p>
+        Computer Science professional with a Professional Degree,
+        dedicated to building high-performance mobile solutions
+        and exploring artificial intelligence.
+      </p>
+
+      <h2>Technical Expertise</h2>
+
+      <p>
+        Flutter, Dart, BLoC, Dio, SQLite, Firebase, Melos,
+        Mason, Django, FastAPI, AWS, PostgreSQL, SQL Server,
+        Agentic AI, Bash, Postman and Git.
+      </p>
+
+      <a href="https://www.linkedin.com/in/alex-maglio-neyra-herrada-04271432a/">
+        Connect with me on LinkedIn
+      </a>
+
+      <p>Please enable JavaScript to explore the interactive portfolio.</p>
+    </main>
+  </noscript>
+
   <script>
     window.addEventListener('flutter-first-frame', () => {
-      document.getElementById('startup-loader').remove();
+      document.getElementById('startup-loader')?.remove();
     }, { once: true });
   </script>
+
   <script src="flutter_bootstrap.js" async></script>
 </body>
 
